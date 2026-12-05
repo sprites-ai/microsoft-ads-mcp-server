@@ -1,0 +1,31 @@
+{
+  "name": "microsoft-ads-mcp-server",
+  "version": "1.1.0",
+  "private": true,
+  "description": "Create and manage Microsoft Advertising (Bing) search campaigns, with approvals.",
+  "homepage": "https://www.sprites.ai/mcp/microsoft-ads",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sprites-ai/microsoft-ads-mcp-server.git"
+  },
+  "license": "MIT",
+  "author": "Sprites (https://www.sprites.ai)",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "sprites"
+  ],
+  "bin": {
+    "microsoft-ads-mcp-server": "bin/server.js"
+  },
+  "files": [
+    "bin"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "mcp-remote": "0.16.7"
+  }
+}

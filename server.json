@@ -1,10 +1,16 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "ai.sprites/microsoft-ads",
-  "title": "Microsoft Advertising by Sprites",
-  "description": "Microsoft Advertising (Bing Ads) for AI agents: reports and campaign changes with approval.",
-  "version": "1.0.0",
+  "title": "Microsoft Ads (Sprites)",
+  "description": "Create and manage Microsoft Advertising (Bing) search campaigns, with approvals.",
+  "version": "1.1.0",
   "websiteUrl": "https://www.sprites.ai/mcp/microsoft-ads",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.sprites.ai/mcp"
+    }
+  ],
   "repository": {
     "url": "https://github.com/sprites-ai/microsoft-ads-mcp-server",
     "source": "github"
@@ -18,10 +24,15 @@
       ]
     }
   ],
-  "remotes": [
+  "packages": [
     {
-      "type": "streamable-http",
-      "url": "https://mcp.sprites.ai/mcp"
+      "registryType": "mcpb",
+      "identifier": "https://github.com/sprites-ai/microsoft-ads-mcp-server/releases/download/v1.1.0/microsoft-ads-mcp-server-1.1.0.mcpb",
+      "version": "1.1.0",
+      "fileSha256": "87441128d741215b25207bf3d05afe85ce7cd92c0690781e982ad0218ad318dc",
+      "transport": {
+        "type": "stdio"
+      }
     }
   ]
 }
